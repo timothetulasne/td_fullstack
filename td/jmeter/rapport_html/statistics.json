@@ -1,0 +1,50 @@
+{
+  "GET /films" : {
+    "transaction" : "GET /films",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 14152.389999999998,
+    "medianResTime" : 14808.0,
+    "minResTime" : 4603.0,
+    "maxResTime" : 18506.0,
+    "pct1ResTime" : 16681.100000000002,
+    "pct2ResTime" : 17261.649999999998,
+    "pct3ResTime" : 18498.579999999994,
+    "throughput" : 0.9239326268328514,
+    "receivedKBytesPerSec" : 1007.2408527782653,
+    "sentKBytesPerSec" : 0.10556652083930039
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 9407.865000000013,
+    "medianResTime" : 7457.5,
+    "minResTime" : 6.0,
+    "maxResTime" : 18506.0,
+    "pct1ResTime" : 16108.5,
+    "pct2ResTime" : 16687.05,
+    "pct3ResTime" : 17763.36,
+    "throughput" : 1.8392495861688432,
+    "receivedKBytesPerSec" : 1024.4754905623506,
+    "sentKBytesPerSec" : 0.2119447765311753
+  },
+  "GET /acteurs" : {
+    "transaction" : "GET /acteurs",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 4663.339999999998,
+    "medianResTime" : 4952.0,
+    "minResTime" : 6.0,
+    "maxResTime" : 7986.0,
+    "pct1ResTime" : 6793.3,
+    "pct2ResTime" : 7428.649999999999,
+    "pct3ResTime" : 7983.769999999999,
+    "throughput" : 0.9649529102979775,
+    "receivedKBytesPerSec" : 23.01186530222325,
+    "sentKBytesPerSec" : 0.11213808234908136
+  }
+}
